@@ -58,6 +58,7 @@ tmp/
 temp/
 reports/
 *.log
+tests/
 
 # Local test PDF output (example/test artifacts)
 Backend/workout.pdf
